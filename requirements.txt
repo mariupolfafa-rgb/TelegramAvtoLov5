@@ -1,0 +1,5 @@
+python-telegram-bot
+telethon
+nest-asyncio
+beautifulsoup4
+requests
